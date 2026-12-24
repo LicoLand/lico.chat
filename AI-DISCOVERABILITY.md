@@ -146,19 +146,6 @@ The repository maintains:
 interoperability and retrieval aids. None guarantees search ranking, indexing,
 answer-engine citation, or traffic.
 
-## External operations after merge
-
-These require provider accounts and therefore are not automated in this repository:
-
-1. Add and verify `https://lico.chat/` in Google Search Console.
-2. Submit `https://lico.chat/sitemap.xml`.
-3. Add the site in Bing Webmaster Tools and submit the same sitemap.
-4. Confirm Cloudflare/WAF rules do not block OAI-SearchBot, Googlebot, Bingbot, ChatGPT-User, or ordinary unauthenticated GET requests for public pages.
-5. Monitor queries and citations that lead to the category, guide, product, architecture, security, and status pages.
-6. Build third-party evidence through real releases, independent technical discussion, benchmarks, reviews, and relevant curated project lists.
-
-Never commit search-console ownership tokens that are intended to remain provider-controlled.
-
 ## Query review set
 
 Periodically test a stable set of queries across major search/answer systems:

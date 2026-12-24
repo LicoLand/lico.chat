@@ -13,7 +13,7 @@ h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 a { color: inherit; text-decoration: none; }
 button, input { font: inherit; color: inherit; }
-/* LicoUp: the site is the client. A light desktop messenger in LicoUp's own colours:
+/* Lico: the site is the client. A light desktop messenger in Lico's own colours:
    the sidebar is a card, the conversation and the details share the page. */
 :root {
   --ink: #15120f; --ink-2: #3b352f; --muted: #7a736b; --paper: #fbfaf8; --white: #fff; --card: #f2efe9; --line: #e9e4dc; --hover: rgb(21 18 15 / .05);

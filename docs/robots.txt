@@ -1,4 +1,4 @@
-# LicoUp is a public product website. Search and answer engines may crawl it.
+# Lico is a public product website. Search and answer engines may crawl it.
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -17,4 +17,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://licoup.com/sitemap.xml
+Sitemap: https://lico.chat/sitemap.xml

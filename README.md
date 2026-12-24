@@ -1,16 +1,16 @@
-# licoup.com
+# lico.chat
 
 Updated: 2026-11-17
 
-Public product website for LicoUp, a secure conversation experience shared by
+Public product website for Lico, a secure conversation experience shared by
 people and agents. The current local-agent client is its first implementation
 phase. Product facts remain owned by the
-[LicoUp repository](https://github.com/LicoLand/LicoUp).
+[Lico repository](https://github.com/LicoLand/Lico).
 
 The download entry points to the Apple silicon macOS DMG in the public
-[v0.1.2 GitHub Release](https://github.com/LicoLand/LicoUp/releases/tag/v0.1.2).
+[v0.6.1 GitHub Release](https://github.com/LicoLand/Lico/releases/tag/v0.6.1).
 That release does not establish availability on other platforms, in the App
-Store, or on an operating official network. Full Lico Arc endpoint integration
+Store, or on an operating official network. Full Cordinary endpoint integration
 remains future work. The website brings the available download and current agent setup requirements
 together in one compatibility overview at `/status/`. Homepage answers and
 guides use that same summary, grounded in the current adapter implementation
@@ -20,7 +20,7 @@ and verification evidence.
 
 The site is static HTML, CSS, and dependency-free JavaScript, with self-hosted
 fonts and artwork. The homepage is the client: with JavaScript the whole page is
-a working LicoUp-style messenger whose conversations carry the product content,
+a working Lico-style messenger whose conversations carry the product content,
 in Chinese and English (`?lang=zh` or `?lang=en` selects one explicitly, and the
 choice is stored locally). Each conversation has its own address, such as
 `/#features`. Its replies are scripted and its group conversation is a
@@ -53,14 +53,14 @@ compatibility. The guide grid, FAQ answers, and roadmap connect the product
 story to those deeper answers. Guide navigation preserves the same information
 architecture. Their canonical URLs are indexed by `sitemap.xml` and `llms.txt`,
 with crawler access described by `robots.txt`. These pages project product facts
-from the LicoUp repository and protocol facts from Lico Arc. They do not replace
+from the Lico repository and protocol facts from Cordinary. They do not replace
 those authorities.
 
 ## Validation and delivery
 
 Run `python3 tools/check_site.py` to verify canonical pages, metadata, internal
 links, sitemap coverage, crawler configuration, and the license projection.
-`docs/CNAME` binds the site to `licoup.com`; GitHub Pages publishes `docs/` from
+`docs/CNAME` binds the site to `lico.chat`; GitHub Pages publishes `docs/` from
 the `main` branch.
 This continuously delivered website has no independent product version. Search
 and answer-engine content follows the

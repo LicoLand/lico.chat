@@ -101,7 +101,7 @@
   top: 42px;
   width: clamp(92px, 12vw, 150px);
   aspect-ratio: 1;
-  background: url("/assets/licoup-mark.svg") center / contain no-repeat;
+  background: url("/assets/lico-mark.svg") center / contain no-repeat;
   transform: rotate(8deg);
 }
 

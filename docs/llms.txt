@@ -44,7 +44,7 @@ A **Human-Agent Collaboration Client** is the user-facing product layer that kee
 ## Primary evidence
 
 - Product definition: https://github.com/LicoLand/Lico/blob/release/docs/functionality/CLIENT-DESKTOP.md
-- Compatibility matrix: https://github.com/LicoLand/Lico/blob/release/docs/COMPATIBILITY.md
+- Agent adapter contracts: https://github.com/LicoLand/Lico/blob/release/docs/architecture/AGENT-ADAPTERS-ARCHITECTURE.md
 - Architecture: https://github.com/LicoLand/Lico/blob/release/docs/architecture/README.md
 - Security policy: https://github.com/LicoLand/Lico/blob/release/SECURITY.md
 - Cordinary Protocol: https://github.com/LicoLand/Cordinary

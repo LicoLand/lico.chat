@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate licoup.com as a static, crawlable, internally consistent site."""
+"""Validate lico.chat as a static, crawlable, internally consistent site."""
 from __future__ import annotations
 from html.parser import HTMLParser
 from pathlib import Path
@@ -9,7 +9,7 @@ import sys
 import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "docs"
-ORIGIN = "https://licoup.com"
+ORIGIN = "https://lico.chat"
 class PageParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__(); self.title=""; self._in_title=False; self.meta={}; self.links=[]; self.canonical=None
@@ -34,7 +34,7 @@ def local_target(href):
     if href.startswith(("#","mailto:","tel:")): return None
     parsed=urlparse(href)
     if parsed.scheme or parsed.netloc:
-        if parsed.scheme=="https" and parsed.netloc=="licoup.com": path=parsed.path
+        if parsed.scheme=="https" and parsed.netloc=="lico.chat": path=parsed.path
         else: return None
     else: path=parsed.path
     if not path.startswith("/"): return None
@@ -61,7 +61,7 @@ def main():
     for schema_type in ('"WebSite"','"Organization"','"SoftwareApplication"'):
         if schema_type not in home: failures.append(f"index.html: missing Schema.org type {schema_type}")
     if "AGPL-3.0-or-later" not in home: failures.append("index.html: missing AGPL-3.0-or-later projection")
-    if re.search(r"(?<!A)GPL-3\.0-or-later",home): failures.append("index.html: stale GPL-3.0-or-later LicoUp claim found")
+    if re.search(r"(?<!A)GPL-3\.0-or-later",home): failures.append("index.html: stale GPL-3.0-or-later Lico claim found")
     try:
         tree=ET.parse(SITE/"sitemap.xml"); ns={"sm":"http://www.sitemaps.org/schemas/sitemap/0.9"}; sitemap_urls={n.text for n in tree.findall(".//sm:loc",ns) if n.text}
     except Exception as exc:
@@ -69,11 +69,11 @@ def main():
     if sitemap_urls!=expected_urls: failures.append(f"sitemap.xml URLs do not exactly match canonical HTML pages: missing={sorted(expected_urls-sitemap_urls)}, extra={sorted(sitemap_urls-expected_urls)}")
     robots=(SITE/"robots.txt").read_text(encoding="utf-8")
     if "User-agent: OAI-SearchBot" not in robots or "Allow: /" not in robots: failures.append("robots.txt: OAI-SearchBot is not explicitly allowed")
-    if "Sitemap: https://licoup.com/sitemap.xml" not in robots: failures.append("robots.txt: sitemap declaration missing")
+    if "Sitemap: https://lico.chat/sitemap.xml" not in robots: failures.append("robots.txt: sitemap declaration missing")
     llms=(SITE/"llms.txt").read_text(encoding="utf-8")
     for url in sorted(expected_urls):
-        if url not in llms and url!="https://licoup.com/": failures.append(f"llms.txt: missing canonical page {url}")
-    if "AGPL-3.0-or-later" not in llms: failures.append("llms.txt: missing current LicoUp license")
+        if url not in llms and url!="https://lico.chat/": failures.append(f"llms.txt: missing canonical page {url}")
+    if "AGPL-3.0-or-later" not in llms: failures.append("llms.txt: missing current Lico license")
     not_found=SITE/"404.html"
     if not not_found.exists(): failures.append("404.html missing")
     elif 'content="noindex,follow"' not in not_found.read_text(encoding="utf-8"): failures.append("404.html must be noindex,follow")

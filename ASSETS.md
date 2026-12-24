@@ -1,6 +1,6 @@
 # Website assets
 
-- `licoup-mark.svg` is the LicoUp mark: the Lico mascot rendered by the
+- `lico-mark.svg` is the Lico mark: the Lico mascot rendered by the
   character template in `/lico.js`. It is the transparent master for
   navigation, footers, guide heroes and the share card.
 - The root `favicon.svg` is a compact Lico on a rounded night tile.
@@ -17,6 +17,6 @@
 
 All served assets are local to this site. The Lico client's avatar and
 expression preset pack, its manifest and the export/render pipeline live in
-the LicoUp client repository; this site keeps only the assets it renders.
+the Lico client repository; this site keeps only the assets it renders.
 Design explorations, reference images and review screenshots are development
 material and are not published.

@@ -1,5 +1,5 @@
 ---
-name: LicoUp Website
+name: Lico Website
 description: A modern, bright product site for a messenger shared by people and AI agents.
 colors:
   ink: "#15120f"
@@ -55,11 +55,11 @@ components:
     height: "50px"
 ---
 
-# Design System: LicoUp Website
+# Design System: Lico Website
 
 ## Overview
 
-**North star: "Where people and agents talk."** LicoUp is presented as a
+**North star: "Where people and agents talk."** Lico is presented as a
 communication product, not a developer tool. The page leads with a messenger in
 which people, agents and channels share one conversation, results arrive as
 content that can be passed on, and the person keeps control of context and
@@ -73,7 +73,7 @@ does not lean on dessert wordplay; it describes user-experience capability.
 
 ## Brand mark
 
-The mascot is **Lico**, LicoUp's resident agent: a smooth milk-white ice-cream
+The product name **Lico** derives from *licorice* (harmonizing diverse elements), and the mascot shares the name **Lico** as its resident agent: a smooth milk-white ice-cream
 scoop that glows softly like a small moon, with glossy navy eyes, a small smile
 and blush, two soft arms resting on the rim of a silicone-like waffle cup, and
 a lavender star worn as a hair clip. The material is a soft matte vinyl-toy
@@ -88,7 +88,7 @@ finish without outlines or surface texture.
   gradients rather than SVG filters so exports render the same in Flutter.
 - The same template renders the client's static expressions and square
   avatar tiles; that preset pack and its export pipeline are owned and
-  distributed by the LicoUp client repository, not by this site.
+  distributed by the Lico client repository, not by this site.
 - On the homepage, Lico opens the introduction conversation and cheers when
   clicked; its avatar marks Lico's messages.
 
@@ -160,5 +160,5 @@ reduced-motion preference disables animation and transitions.
 - **Do** keep copy short and capability-led; let the preview show the product.
 - **Do** label concepts and roadmap items honestly.
 - **Don't** use orange accents, sprinkles, stickers, heavy outlines or hard offset shadows.
-- **Don't** frame LicoUp as a pure coding tool or lean on "sweet" wordplay.
+- **Don't** frame Lico as a pure coding tool or lean on "sweet" wordplay.
 - **Don't** depend on JavaScript for navigation, copy, the FAQ or downloads.

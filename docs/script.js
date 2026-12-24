@@ -4,8 +4,8 @@
   const root = document.documentElement;
   root.classList.add("js");
 
-  const LANGUAGE_KEY = "licoup-site-language";
-  const MOTION_KEY = "licoup-site-motion";
+  const LANGUAGE_KEY = "lico-site-language";
+  const MOTION_KEY = "lico-site-motion";
   const languages = new Set(["en", "zh"]);
   const stateCopy = {
     en: {

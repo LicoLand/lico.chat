@@ -1,6 +1,6 @@
 {
-  "name": "LicoUp",
-  "short_name": "LicoUp",
+  "name": "Lico",
+  "short_name": "Lico",
   "description": "Open-source, local-first Human-Agent Collaboration Client for people and AI agents.",
   "start_url": "/",
   "display": "browser",

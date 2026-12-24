@@ -1,41 +1,41 @@
-/* LicoUp: the site is the client. Every control here does what it says. */
+/* Lico: the site is the client. Every control here does what it says. */
 (() => {
   "use strict";
   const SITE = "";
   document.documentElement.classList.add("client");
-  const DMG = "https://github.com/LicoLand/LicoUp/releases/download/v0.1.2/LicoUp-macos-arm64.dmg", RELEASE = "https://github.com/LicoLand/LicoUp/releases/tag/v0.1.2";
+  const DMG = "https://github.com/LicoLand/Lico/releases/download/v0.6.1/LicoUp-macos-arm64.dmg", RELEASE = "https://github.com/LicoLand/Lico/releases/tag/v0.6.1";
   const T = {
     en: { search: "Search", get: "Download for macOS", lang: "中文", box: "Message ", today_: "Today", lico: "Lico", crew: "Launch crew", today: "Features", roadmap: "Roadmap", guides: "Guides", agents: "Agents",
-      nLico: "LicoUp's resident agent", nCrew: "Concept preview · 3 people, 2 agents", nToday: "Available today", nRoadmap: "Where we're heading", nGuides: "Guides are in English", nAgents: "13 built-in adapters",
+      nLico: "Your resident agent", nCrew: "Concept preview · 3 people, 2 agents", nToday: "Available today", nRoadmap: "Where we're heading", nGuides: "Guides are in English", nAgents: "13 built-in adapters",
       hero: "People. Agents. One conversation.", heroSub: "An open-source messenger where people and AI agents share context, pass work along and deliver results where they belong. You stay in control.",
-      lico1: "Hi! I'm Lico. Ask me anything about LicoUp.", lico3: "Today: 13 local agents on Macs with Apple silicon. Messaging with people is on the roadmap.",
-      qWhat: "What is LicoUp?", qAgents: "Which agents?", qPeople: "Can I message people?", qOffline: "Is it offline?", qGet: "Download",
-      aWhat: "An open-source, local-first Human-Agent Collaboration Client. It starts with conversations with the AI agents on your Mac and is growing into a messenger for people and agents.", aAgents: "13 built-in adapters, including Claude Code, Codex, Cursor, GitHub Copilot and OpenCode. Install and set up each agent first; its version and interface decide what works.", aPeople: "Not yet. Today's release focuses on local agents. Messaging with people, shared results and multi-device history are on the roadmap.", aOffline: "Not quite. Your conversations stay on your device, but an agent you pick may use an online model, which sees what you send it.", aElse: "I can tell you what LicoUp is, which agents it works with, and how to get it.",
-      askGet: "Download LicoUp v0.1.2 for Macs with Apple silicon?", yesGet: "Download", noGet: "Not now", okGet: "Download started", aGot: "The release page has the DMG and verification files.", lRelease: "See the release", aLater: "No rush. It's free and open source whenever you're ready.", lCompat: "Check compatibility",
+      lico1: "Hi! I'm Lico — ask me anything about the app.", lico3: "Today: 13 local agents on Macs with Apple silicon. Messaging with people is on the roadmap.",
+      qWhat: "What is Lico?", qAgents: "Which agents?", qPeople: "Can I message people?", qOffline: "Is it offline?", qGet: "Download",
+      aWhat: "An open-source, local-first Human-Agent Collaboration Client. It starts with conversations with the AI agents on your Mac and is growing into a messenger for people and agents.", aAgents: "13 built-in adapters, including Claude Code, Codex, Cursor, GitHub Copilot and OpenCode. Install and set up each agent first; its version and interface decide what works.", aPeople: "Not yet. Today's release focuses on local agents. Messaging with people, shared results and multi-device history are on the roadmap.", aOffline: "Not quite. Your conversations stay on your device, but an agent you pick may use an online model, which sees what you send it.", aElse: "I can tell you what Lico is, which agents it works with, and how to get it.",
+      askGet: "Download Lico v0.6.1 for Macs with Apple silicon?", yesGet: "Download", noGet: "Not now", okGet: "Download started", aGot: "The release page has the DMG and verification files.", lRelease: "See the release", aLater: "No rush. It's free and open source whenever you're ready.", lCompat: "Check compatibility",
       mia1: "Can we get release notes out today?", cMention: "@Claude Code draft them from this week's changes.", askRead: "Claude Code wants to read this week's changes", allow: "Allow", deny: "Deny", allowed: "Allowed once", denied: "Denied", ccNo: "Understood. I won't read them.", ccBlind: "I can't see this week's changes. Turn them on under Visible to agents.",
       docTitle: "Release notes · v2.4", d1: "Search is twice as fast", d2: "Dark mode on mobile", d3: "12 bug fixes", edit: "Edit", done: "Done", share: "Share", leo1: "Looks great. Ship it!", shareTo: "Share to", send: "Send", shared: "Shared to ", and: " and ", cx1: "Review done. Nothing blocking.", mia2: "Sounds good!", leo2: "See you at 3.",
       members: "Members", you: "You", me: "Me", visible: "Visible to agents", ctx1: "This week's changes", ctx2: "Customer list", about: "About",
       f1: "Bring in the right agent. @mention Claude Code, Codex or any connected agent. It joins with the context you choose.", f2: "Stay in control. Choose what each agent can see. Sensitive actions wait for your approval.", f3: "Pick up where you left off. Conversations live on your device, so goals and decisions stay in view.", tryCrew: "Try it in Launch crew",
-      r1: "Now: local agents on your Mac. 13 built-in adapters, explicit approvals and conversations that last.", r2: "Next: people and shared results. Message people alongside agents, and send results to the conversations that need them.", r3: "Later: every device, an open network. Multi-device history and federation over the Lico Arc Protocol, with your endpoint in charge.",
+      r1: "Now: local agents on your Mac. 13 built-in adapters, explicit approvals and conversations that last.", r2: "Next: people and shared results. Message people alongside agents, and send results to the conversations that need them.", r3: "Later: every device, an open network. Multi-device history and federation over the Cordinary protocol, with your endpoint in charge.",
       g1: "What is agent collaboration?", g2: "Everyday use cases", g3: "Coding-agent interfaces, compared", g4: "Orchestration vs. collaboration", g5: "The product", g6: "Privacy & security", g7: "Local-first architecture", g8: "Compatibility",
-      fact1: "Free and open source under AGPL-3.0-or-later.", fact2: "v0.1.2 for Macs with Apple silicon.", fact3: "Conversations live on your device.", back: "Conversations", info: "Details", github: "GitHub" },
+      fact1: "Free and open source under AGPL-3.0-or-later.", fact2: "v0.6.1 for Macs with Apple silicon.", fact3: "Conversations live on your device.", back: "Conversations", info: "Details", github: "GitHub" },
     zh: { search: "搜索", get: "下载 macOS 版", lang: "EN", box: "发消息给 ", today_: "今天", lico: "Lico", crew: "发布小队", today: "功能", roadmap: "路线图", guides: "指南", agents: "智能体",
-      nLico: "LicoUp 的常驻智能体", nCrew: "概念预览 · 3 位成员，2 个智能体", nToday: "现已可用", nRoadmap: "我们的方向", nGuides: "指南目前为英文", nAgents: "内置 13 种适配器",
+      nLico: "你的常驻智能体", nCrew: "概念预览 · 3 位成员，2 个智能体", nToday: "现已可用", nRoadmap: "我们的方向", nGuides: "指南目前为英文", nAgents: "内置 13 种适配器",
       hero: "人与智能体，同频对话。", heroSub: "开源的人机协同通讯软件。人与 AI 智能体共享上下文、接力协作，把成果送到该去的地方。每一步，都由你掌控。",
-      lico1: "你好呀！我是 Lico，关于 LicoUp 的事都可以问我。", lico3: "当前：Apple 芯片 Mac 上的 13 种本地智能体。与真人的通讯功能在路线图中。",
-      qWhat: "LicoUp 是什么？", qAgents: "支持哪些智能体？", qPeople: "能和其他人聊天吗？", qOffline: "是完全离线吗？", qGet: "下载",
-      aWhat: "开源、本地优先的人与智能体协作客户端。它从你 Mac 上的 AI 智能体对话起步，正在成长为人与智能体共同使用的通讯软件。", aAgents: "内置 13 种适配器，包括 Claude Code、Codex、Cursor、GitHub Copilot 和 OpenCode。每个智能体需先自行安装配置，具体可用功能取决于其版本和接口。", aPeople: "还不能。当前版本专注于本地智能体，与真人通讯、成果分享和多设备历史都在路线图中。", aOffline: "不完全是。对话保存在你的设备上，但你选择的智能体可能调用在线模型，模型服务能看到发给它的内容。", aElse: "我可以告诉你 LicoUp 是什么、支持哪些智能体，以及怎么下载。",
-      askGet: "下载 LicoUp v0.1.2（适用于 Apple 芯片 Mac）？", yesGet: "下载", noGet: "先不用", okGet: "已开始下载", aGot: "发布页提供 DMG 与校验文件。", lRelease: "查看发布页", aLater: "不着急，它免费开源，随时可以下载。", lCompat: "查看兼容说明",
+      lico1: "你好呀！我是常驻智能体 Lico，什么都可以问我。", lico3: "当前：Apple 芯片 Mac 上的 13 种本地智能体。与真人的通讯功能在路线图中。",
+      qWhat: "Lico 是什么？", qAgents: "支持哪些智能体？", qPeople: "能和其他人聊天吗？", qOffline: "是完全离线吗？", qGet: "下载",
+      aWhat: "开源、本地优先的人与智能体协作客户端。它从你 Mac 上的 AI 智能体对话起步，正在成长为人与智能体共同使用的通讯软件。", aAgents: "内置 13 种适配器，包括 Claude Code、Codex、Cursor、GitHub Copilot 和 OpenCode。每个智能体需先自行安装配置，具体可用功能取决于其版本和接口。", aPeople: "还不能。当前版本专注于本地智能体，与真人通讯、成果分享和多设备历史都在路线图中。", aOffline: "不完全是。对话保存在你的设备上，但你选择的智能体可能调用在线模型，模型服务能看到发给它的内容。", aElse: "我可以告诉你 Lico 是什么、支持哪些智能体，以及怎么下载。",
+      askGet: "下载 Lico v0.6.1（适用于 Apple 芯片 Mac）？", yesGet: "下载", noGet: "先不用", okGet: "已开始下载", aGot: "发布页提供 DMG 与校验文件。", lRelease: "查看发布页", aLater: "不着急，它免费开源，随时可以下载。", lCompat: "查看兼容说明",
       mia1: "今天能把更新说明发出去吗？", cMention: "@Claude Code 根据本周的改动起草一份。", askRead: "Claude Code 请求读取本周的改动", allow: "允许", deny: "拒绝", allowed: "已允许本次", denied: "已拒绝", ccNo: "好的，我不会读取。", ccBlind: "我看不到本周改动。请在“智能体可见”里打开。",
       docTitle: "更新说明 · v2.4", d1: "搜索速度提升一倍", d2: "移动端支持深色模式", d3: "修复 12 个问题", edit: "编辑", done: "完成", share: "分享", leo1: "写得好，发吧！", shareTo: "分享到", send: "发送", shared: "已分享到 ", and: " 和 ", cx1: "审查完成，没有阻塞项。", mia2: "好呀！", leo2: "三点见。",
       members: "成员", you: "你", me: "我", visible: "智能体可见", ctx1: "本周改动", ctx2: "客户名单", about: "关于",
       f1: "请来合适的智能体。@ 一下 Claude Code、Codex 或任何已接入的智能体，它会带着你选定的上下文加入。", f2: "始终由你掌控。为每个智能体选择可见的内容，敏感操作等你批准。", f3: "随时接着来。对话保存在你的设备上，目标与决定一直清晰可见。", tryCrew: "去发布小队试试",
-      r1: "现在：Mac 上的本地智能体。13 种内置适配器、明确的授权，以及能延续的对话。", r2: "下一步：真人通讯与成果分享。和真人、智能体一起聊，把成果送进需要它的对话。", r3: "未来：跨设备，开放网络。多设备历史与基于 Lico Arc 协议的联邦互通，由你的端点做主。",
+      r1: "现在：Mac 上的本地智能体。13 种内置适配器、明确的授权，以及能延续的对话。", r2: "下一步：真人通讯与成果分享。和真人、智能体一起聊，把成果送进需要它的对话。", r3: "未来：跨设备，开放网络。多设备历史与基于 Cordinary 协议的联邦互通，由你的端点做主。",
       g1: "什么是人与智能体协作？", g2: "日常使用场景", g3: "编码智能体接口对比", g4: "编排与协作有何不同", g5: "产品介绍", g6: "隐私与安全", g7: "本地优先架构", g8: "兼容说明",
-      fact1: "以 AGPL-3.0-or-later 免费开源。", fact2: "v0.1.2，适用于 Apple 芯片 Mac。", fact3: "对话保存在你的设备上。", back: "会话列表", info: "详情", github: "GitHub" },
+      fact1: "以 AGPL-3.0-or-later 免费开源。", fact2: "v0.6.1，适用于 Apple 芯片 Mac。", fact3: "对话保存在你的设备上。", back: "会话列表", info: "详情", github: "GitHub" },
   };
   /* Language: ?lang= first, then the stored choice, then the browser. */
-  const LANGUAGE_KEY = "licoup-site-language";
+  const LANGUAGE_KEY = "lico-site-language";
   const known = (value) => (value === "zh" || value === "en" ? value : null);
   const stored = () => { try { return localStorage.getItem(LANGUAGE_KEY); } catch { return null; } };
   let lang = known(new URLSearchParams(location.search).get("lang")) ?? known(stored()) ?? ((navigator.language || "en").startsWith("zh") ? "zh" : "en");
@@ -44,7 +44,7 @@
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const icon = (id) => `<svg class="icon" aria-hidden="true"><use href="#i-${id}"/></svg>`;
   const clock = () => new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
-  const WHO = { lico: ["Lico", "av-lico", `<img src="/assets/licoup-mark.svg" alt="">`], mia: ["Mia", "av-mia", "M"], leo: ["Leo", "av-leo", "L"], cc: ["Claude Code", "av-cc", "C"], cx: ["Codex", "av-cx", "X"] };
+  const WHO = { lico: ["Lico", "av-lico", `<img src="/assets/lico-mark.svg" alt="">`], mia: ["Mia", "av-mia", "M"], leo: ["Leo", "av-leo", "L"], cc: ["Claude Code", "av-cc", "C"], cx: ["Codex", "av-cx", "X"] };
   const av = (who) => `<b class="av ${WHO[who][1]}" aria-hidden="true">${WHO[who][2]}</b>`;
   const ai = (who) => (who === "cc" || who === "cx" ? '<em class="tag">AI</em>' : "");
   const AGENTS = "Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Antigravity, Kilo Code, OpenClaw, Hermes Agent, Kimi Code, Pi Agent, DeepSeek Harness, Lico Agent.";
@@ -113,7 +113,7 @@
   };
   const draw = () => {
     document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
-    document.title = lang === "zh" ? "LicoUp — 人与智能体，同频对话" : "LicoUp — People. Agents. One conversation.";
+    document.title = lang === "zh" ? "Lico — 人与智能体，同频对话" : "Lico — People. Agents. One conversation.";
     $("search").placeholder = t("search"); $("lang").textContent = t("lang"); $("get").querySelector("span").textContent = t("get"); $("gh").setAttribute("aria-label", t("github"));
     $("back").setAttribute("aria-label", t("back")); $("info-toggle").setAttribute("aria-label", t("info")); $("send").setAttribute("aria-label", t("send"));
     $("head-av").innerHTML = mark(now); $("title").textContent = t(now); $("note").textContent = t(C[now].note); input.placeholder = t("box") + t(now);
@@ -127,7 +127,7 @@
   const lico = (id, text) => {
     const s = text.toLowerCase();
     if (/download|install|get it|下载|安装/.test(s)) return say(id, [{ k: "ask", who: "lico", key: "askGet", yes: "yesGet", no: "noGet", okText: "okGet", noText: "noGet", href: DMG, state: "open", then: (ok) => say(id, [M("lico", ok ? "aGot" : "aLater", ok ? ["lRelease", RELEASE] : null)]) }]);
-    const key = /agent|adapter|claude|codex|cursor|智能体|支持|适配/.test(s) ? "aAgents" : /people|person|friend|team|human|真人|别人|其他人|聊天/.test(s) ? "aPeople" : /offline|local|privacy|private|离线|本地|隐私/.test(s) ? "aOffline" : /what|licoup|是什么|介绍|干什么/.test(s) ? "aWhat" : "aElse";
+    const key = /agent|adapter|claude|codex|cursor|智能体|支持|适配/.test(s) ? "aAgents" : /people|person|friend|team|human|真人|别人|其他人|聊天/.test(s) ? "aPeople" : /offline|local|privacy|private|离线|本地|隐私/.test(s) ? "aOffline" : /what|lico|licoup|是什么|介绍|干什么/.test(s) ? "aWhat" : "aElse";
     say(id, [M("lico", key, key === "aAgents" ? ["lCompat", SITE + "/status/"] : null)]);
   };
   const crew = (text) => {
